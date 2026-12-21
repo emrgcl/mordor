@@ -9,3 +9,5 @@ git config --global http.proxy http://proxy.server.com:port
 # If the proxy requires authentation using ntlm authentication
 git --global http.proxy http://:@proxy.server.com:port
 git config --global verifySSL false
+
+sth sth
